@@ -1,0 +1,546 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo S.p.A. | The Business of War</title>
+
+<style>
+:root {
+  --bg: #090a0d;
+  --panel: #12151b;
+  --red: #c62828;
+  --gold: #c8a45c;
+  --text: #e8e8e8;
+  --muted: #9298a3;
+  --line: #292d35;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 22px 8%;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.back {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.back:hover {
+  color: var(--gold);
+}
+
+.hero {
+  padding: 100px 8% 75px;
+  background: linear-gradient(110deg, #15171c, #090a0d 75%);
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  color: var(--red);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 82px);
+  letter-spacing: -3px;
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 650px;
+  font-size: 17px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.section-label {
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 22px;
+  color: #fff;
+}
+
+h3 {
+  color: var(--gold);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+p {
+  color: #c1c5cc;
+  margin-bottom: 17px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.stat {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 25px;
+  border-top: 2px solid var(--red);
+}
+
+.stat strong {
+  display: block;
+  font-size: 30px;
+  color: var(--gold);
+  margin-bottom: 5px;
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 25px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.highlight {
+  border-left: 3px solid var(--gold);
+  padding: 18px 22px;
+  background: #17191e;
+  margin: 25px 0;
+}
+
+.highlight p {
+  margin: 0;
+}
+
+.timeline {
+  border-left: 1px solid var(--red);
+  margin: 30px 0 0 8px;
+  padding-left: 25px;
+}
+
+.event {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.event::before {
+  content: "";
+  position: absolute;
+  left: -31px;
+  top: 9px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.event strong {
+  color: var(--gold);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.source-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.source-list li {
+  border-bottom: 1px solid var(--line);
+  padding: 13px 0;
+}
+
+.source-list a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.source-list a:hover {
+  text-decoration: underline;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 25px;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 8%;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  .hero {
+    padding: 70px 7%;
+  }
+  header {
+    padding: 18px 6%;
+  }
+  .container {
+    padding: 48px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">THE BUSINESS OF WAR</div>
+  <a class="back" href="index.html">← Torna alla homepage</a>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">COMPANY INVESTIGATION / 001</div>
+  <h1>LEONARDO<br>S.p.A.</h1>
+  <p class="subtitle">
+    Tecnologia, difesa e interessi economici.
+    Un'indagine sul ruolo di uno dei principali gruppi
+    industriali italiani nel mercato globale della sicurezza.
+  </p>
+</section>
+
+<main>
+
+<section class="container">
+  <div class="section-label">01 / PROFILO AZIENDALE</div>
+  <h2>Chi è Leonardo?</h2>
+
+  <p>
+    Leonardo S.p.A. è un gruppo industriale italiano attivo
+    nei settori dell'aerospazio, della difesa e della sicurezza.
+    Ha sede a Roma ed è presente in numerosi mercati
+    internazionali.
+  </p>
+
+  <p>
+    Le sue attività comprendono sistemi elettronici,
+    aeronautica, elicotteri, tecnologie spaziali,
+    cybersecurity e soluzioni per la sicurezza.
+    Una parte importante del suo mercato è costituita
+    da governi e istituzioni pubbliche.
+  </p>
+
+  <div class="highlight">
+    <p>
+      <strong>La questione centrale:</strong>
+      quando gli Stati aumentano la spesa per la difesa,
+      quali opportunità economiche si aprono per le aziende
+      che forniscono tecnologie e servizi militari?
+    </p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">02 / DATI ECONOMICI</div>
+  <h2>La dimensione del gruppo</h2>
+
+  <p>
+    I dati seguenti si riferiscono al Gruppo Leonardo
+    e all'esercizio finanziario 2025.
+  </p>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>€19,5 mld</strong>
+      <span>Ricavi 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>€23,8 mld</strong>
+      <span>Nuovi ordini 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>€46,6 mld</strong>
+      <span>Portafoglio ordini</span>
+    </div>
+
+    <div class="stat">
+      <strong>€1,75 mld</strong>
+      <span>EBITA 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>62.762</strong>
+      <span>Persone nel mondo</span>
+    </div>
+
+    <div class="stat">
+      <strong>150</strong>
+      <span>Paesi con presenza commerciale</span>
+    </div>
+  </div>
+
+  <p class="note">
+    Fonte: Leonardo, Annual Report Summary 2025.
+    I valori sono arrotondati. L'EBITA è un indicatore
+    del risultato operativo prima di interessi, imposte
+    e ammortamenti di alcune attività immateriali.
+  </p>
+</section>
+
+<section class="container">
+  <div class="section-label">03 / PROPRIETÀ E CONTROLLO</div>
+  <h2>Chi possiede Leonardo?</h2>
+
+  <p>
+    Leonardo è una società quotata in Borsa, ma lo Stato
+    italiano mantiene una partecipazione rilevante
+    attraverso il Ministero dell'Economia e delle Finanze.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>30,204%</h3>
+      <p>
+        Quota detenuta dal Ministero dell'Economia
+        e delle Finanze al 10 marzo 2026.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Mercato azionario</h3>
+      <p>
+        Il restante capitale è distribuito tra investitori
+        istituzionali, investitori individuali e azioni proprie.
+      </p>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p>
+      Questo significa che Leonardo è un'impresa quotata
+      con una presenza pubblica significativa nella propria
+      struttura azionaria. Le decisioni aziendali e gli
+      interessi strategici dello Stato si incontrano quindi
+      in un settore considerato sensibile per la sicurezza
+      nazionale.
+    </p>
+  </div>
+
+  <p class="note">
+    Fonte: Relazione sul governo societario di Leonardo,
+    dati sull'azionariato al 10 marzo 2026.
+  </p>
+</section>
+
+<section class="container">
+  <div class="section-label">04 / STORIA</div>
+  <h2>Dalle origini a Leonardo</h2>
+
+  <div class="timeline">
+
+    <div class="event">
+      <strong>1948</strong>
+      <p>
+        Nasce Finmeccanica, società legata alla
+        ricostruzione e allo sviluppo industriale italiano
+        del dopoguerra.
+      </p>
+    </div>
+
+    <div class="event">
+      <strong>2016</strong>
+      <p>
+        Viene approvato il cambio di denominazione
+        da Finmeccanica a Leonardo.
+      </p>
+    </div>
+
+    <div class="event">
+      <strong>2017</strong>
+      <p>
+        Il nuovo nome Leonardo diventa ufficialmente
+        operativo dal 1° gennaio.
+      </p>
+    </div>
+
+    <div class="event">
+      <strong>Oggi</strong>
+      <p>
+        Il gruppo opera a livello internazionale
+        nei settori aerospaziale, difesa e sicurezza.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">05 / GUERRA ED ECONOMIA</div>
+  <h2>Il legame con i conflitti</h2>
+
+  <p>
+    I conflitti armati e le tensioni geopolitiche possono
+    influenzare profondamente il mercato della difesa.
+    Gli Stati possono decidere di aumentare i propri
+    investimenti militari, aggiornare le tecnologie
+    e rafforzare le proprie capacità di sicurezza.
+  </p>
+
+  <p>
+    Per un gruppo come Leonardo, che vende prodotti,
+    tecnologie e servizi anche a governi e forze armate,
+    l'aumento della domanda pubblica può rappresentare
+    un'importante opportunità commerciale.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Spesa pubblica</h3>
+      <p>
+        Gli investimenti statali nella difesa possono
+        tradursi in contratti per aziende del settore.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Domanda internazionale</h3>
+      <p>
+        Le tensioni geopolitiche possono spingere diversi
+        Paesi a rafforzare le proprie capacità tecnologiche
+        e militari.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Ricavi e commesse</h3>
+      <p>
+        Nuovi contratti possono contribuire alla crescita
+        degli ordini e del portafoglio aziendale.
+      </p>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p>
+      <strong>Attenzione:</strong>
+      l'esistenza di un conflitto e la crescita degli ordini
+      di un'azienda non dimostrano automaticamente che
+      quella specifica azienda abbia tratto profitto da
+      quel conflitto. Per dimostrarlo servono contratti,
+      destinatari, autorizzazioni e dati verificabili.
+    </p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">06 / FONTI</div>
+  <h2>Documenti e verifiche</h2>
+
+  <p>
+    Questa indagine si basa su documenti aziendali,
+    informazioni societarie e fonti istituzionali.
+    I dati economici devono essere letti nel loro
+    contesto e aggiornati quando vengono pubblicati
+    nuovi bilanci.
+  </p>
+
+  <ul class="source-list">
+    <li>
+      <a href="https://www.leonardo.com/" target="_blank">
+        Leonardo S.p.A. — Sito ufficiale
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.leonardo.com/en/investors/"
+         target="_blank">
+        Leonardo — Investor Relations
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.borsaitaliana.it/"
+         target="_blank">
+        Borsa Italiana — Informazioni societarie
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.corteconti.it/"
+         target="_blank">
+        Corte dei Conti — Documentazione istituzionale
+      </a>
+    </li>
+  </ul>
+
+  <p class="note">
+    Ultimo aggiornamento della scheda: dicembre 2026.
+    I dati economici riportati si riferiscono al 2025.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  THE BUSINESS OF WAR © 2026
+  <br>
+  Independent research project
+  <br>
+  Informazione, analisi e trasparenza.
+</footer>
+
+</body>
+</html>
