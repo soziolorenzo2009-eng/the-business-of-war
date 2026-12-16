@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lockheed Martin | The Business of War</title>
+
+<style>
+:root {
+  --bg: #090a0d;
+  --panel: #12151b;
+  --red: #c62828;
+  --gold: #c8a45c;
+  --text: #e8e8e8;
+  --muted: #9298a3;
+  --line: #292d35;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+header {
+  padding: 22px 8%;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.back {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.back:hover {
+  color: var(--gold);
+}
+
+.hero {
+  padding: 100px 8% 75px;
+  background: linear-gradient(110deg, #17191f, #090a0d 75%);
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  color: var(--red);
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 82px);
+  letter-spacing: -3px;
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 650px;
+  font-size: 17px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.section-label {
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 22px;
+  color: #fff;
+}
+
+h3 {
+  color: var(--gold);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+p {
+  color: #c1c5cc;
+  margin-bottom: 17px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.stat {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 25px;
+  border-top: 2px solid var(--red);
+}
+
+.stat strong {
+  display: block;
+  font-size: 30px;
+  color: var(--gold);
+  margin-bottom: 5px;
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 25px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.highlight {
+  border-left: 3px solid var(--gold);
+  padding: 18px 22px;
+  background: #17191e;
+  margin: 25px 0;
+}
+
+.highlight p {
+  margin: 0;
+}
+
+.timeline {
+  border-left: 1px solid var(--red);
+  margin: 30px 0 0 8px;
+  padding-left: 25px;
+}
+
+.event {
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.event::before {
+  content: "";
+  position: absolute;
+  left: -31px;
+  top: 9px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.event strong {
+  color: var(--gold);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.source-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.source-list li {
+  border-bottom: 1px solid var(--line);
+  padding: 13px 0;
+}
+
+.source-list a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.source-list a:hover {
+  text-decoration: underline;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 25px;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 8%;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  .hero {
+    padding: 70px 7%;
+  }
+  header {
+    padding: 18px 6%;
+  }
+  .container {
+    padding: 48px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">THE BUSINESS OF WAR</div>
+  <a class="back" href="index.html">← Torna alla homepage</a>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">COMPANY INVESTIGATION / 002</div>
+  <h1>LOCKHEED<br>MARTIN</h1>
+  <p class="subtitle">
+    Il gigante americano della difesa.
+    Un'indagine sul rapporto tra industria militare,
+    contratti pubblici e interessi economici globali.
+  </p>
+</section>
+
+<main>
+
+<section class="container">
+  <div class="section-label">01 / PROFILO AZIENDALE</div>
+  <h2>Chi è Lockheed Martin?</h2>
+
+  <p>
+    Lockheed Martin Corporation è una delle principali
+    aziende statunitensi nel settore aerospaziale,
+    della difesa e delle tecnologie per la sicurezza.
+    La sua sede principale si trova a Bethesda,
+    nel Maryland, negli Stati Uniti.
+  </p>
+
+  <p>
+    Il gruppo sviluppa e fornisce tecnologie e servizi
+    destinati principalmente a governi, forze armate
+    e istituzioni pubbliche. Le sue attività comprendono
+    aeronautica, sistemi di difesa, tecnologie spaziali,
+    elettronica e servizi di supporto.
+  </p>
+
+  <div class="highlight">
+    <p>
+      <strong>La domanda dell'indagine:</strong>
+      quanto dipende il fatturato di un grande gruppo
+      della difesa dalle decisioni di spesa dei governi?
+      E quali conseguenze economiche possono derivare
+      dall'aumento della domanda militare?
+    </p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">02 / DATI ECONOMICI</div>
+  <h2>La dimensione del gruppo</h2>
+
+  <p>
+    I dati seguenti si riferiscono all'esercizio
+    finanziario 2025 e sono espressi in dollari
+    statunitensi.
+  </p>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>$75,0 mld</strong>
+      <span>Ricavi 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>$5,0 mld</strong>
+      <span>Utile netto 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>$193,6 mld</strong>
+      <span>Portafoglio ordini a fine 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>$8,6 mld</strong>
+      <span>Flusso di cassa operativo</span>
+    </div>
+
+    <div class="stat">
+      <strong>Circa 121.000</strong>
+      <span>Dipendenti nel mondo</span>
+    </div>
+  </div>
+
+  <p class="note">
+    Fonte: Lockheed Martin, risultati finanziari
+    e documentazione annuale 2025.
+    I valori sono arrotondati.
+  </p>
+</section>
+
+<section class="container">
+  <div class="section-label">03 / DA DOVE ARRIVANO I RICAVI?</div>
+  <h2>Il peso dei contratti pubblici</h2>
+
+  <p>
+    Uno degli elementi più importanti del modello
+    economico di Lockheed Martin è il rapporto con
+    il governo degli Stati Uniti.
+  </p>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>72%</strong>
+      <span>Vendite riconducibili al governo USA nel 2025</span>
+    </div>
+
+    <div class="stat">
+      <strong>63%</strong>
+      <span>Vendite riconducibili al Dipartimento della Difesa USA</span>
+    </div>
+
+    <div class="stat">
+      <strong>28%</strong>
+      <span>Vendite a clienti internazionali</span>
+    </div>
+  </div>
+
+  <p>
+    Queste percentuali sono quelle riportate dalla
+    stessa società nel proprio rapporto annuale.
+    Le vendite al governo statunitense comprendono
+    sia contratti diretti sia attività svolte come
+    subappaltatore.
+  </p>
+
+  <div class="highlight">
+    <p>
+      <strong>Un punto fondamentale:</strong>
+      una parte molto consistente dei ricavi dipende
+      dalle decisioni di bilancio, dalle priorità
+      strategiche e dai programmi di approvvigionamento
+      del governo americano.
+    </p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">04 / AREE DI ATTIVITÀ</div>
+  <h2>Quattro divisioni principali</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Aeronautics</h3>
+      <p>
+        Progettazione, produzione, aggiornamento
+        e assistenza di velivoli e tecnologie
+        aeronautiche. Ricavi 2025: circa 30,3
+        miliardi di dollari.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Missiles and Fire Control</h3>
+      <p>
+        Tecnologie per la difesa, sistemi missilistici,
+        controllo e integrazione di sistemi militari.
+        Ricavi 2025: circa 14,5 miliardi di dollari.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Rotary and Mission Systems</h3>
+      <p>
+        Elicotteri, sistemi navali, sensori,
+        tecnologie elettroniche, comunicazioni
+        e servizi di supporto.
+        Ricavi 2025: circa 17,3 miliardi di dollari.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Space</h3>
+      <p>
+        Satelliti, tecnologie spaziali, sistemi
+        di comunicazione e programmi per la
+        sicurezza nazionale.
+        Ricavi 2025: circa 13,0 miliardi di dollari.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">05 / STORIA</div>
+  <h2>Le origini del gruppo</h2>
+
+  <div class="timeline">
+
+    <div class="event">
+      <strong>1912</strong>
+      <p>
+        Allan e Malcolm Loughead avviano negli Stati
+        Uniti un'attività legata allo sviluppo
+        dell'aviazione, una delle origini storiche
+        del marchio Lockheed.
+      </p>
+    </div>
+
+    <div class="event">
+      <strong>1961</strong>
+      <p>
+        Nasce Martin Marietta dalla fusione di
+        Martin Company e American-Marietta.
+      </p>
+    </div>
+
+    <div class="event">
+      <strong>1995</strong>
+      <p>
+        Lockheed Corporation e Martin Marietta
+        si fondono, dando origine a Lockheed
+        Martin Corporation.
+      </p>
+    </div>
+
+    <div class="event">
+      <strong>Oggi</strong>
+      <p>
+        Il gruppo opera su scala internazionale
+        e rappresenta uno dei principali fornitori
+        di tecnologie aerospaziali e per la difesa.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">06 / GUERRA ED ECONOMIA</div>
+  <h2>Quando la tensione diventa domanda</h2>
+
+  <p>
+    Nel proprio rapporto annuale 2025, Lockheed Martin
+    riconosce che i conflitti e le tensioni in aree
+    come Europa, Medio Oriente e Pacifico hanno
+    aumentato l'attenzione internazionale verso
+    le esigenze di sicurezza.
+  </p>
+
+  <p>
+    La società afferma inoltre che questi sviluppi
+    possono generare interesse per determinati
+    prodotti e servizi, mentre i governi cercano
+    di rafforzare le proprie capacità e ricostituire
+    le scorte.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Decisioni politiche</h3>
+      <p>
+        I governi stabiliscono bilanci, priorità
+        e programmi di approvvigionamento.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Contratti industriali</h3>
+      <p>
+        Le decisioni pubbliche possono trasformarsi
+        in ordini e contratti per le imprese del settore.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Risultati economici</h3>
+      <p>
+        Ordini, consegne e servizi possono contribuire
+        ai ricavi e al portafoglio ordini aziendale.
+      </p>
+    </div>
+  </div>
+
+  <div class="highlight">
+    <p>
+      <strong>Il limite dell'analisi:</strong>
+      il fatto che un'azienda fornisca tecnologie
+      militari e registri ricavi elevati non dimostra,
+      da solo, che abbia tratto un profitto specifico
+      da un determinato conflitto. Per stabilirlo
+      occorre verificare contratti, destinatari,
+      autorizzazioni e risultati economici.
+    </p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-label">07 / FONTI</div>
+  <h2>Documenti e verifiche</h2>
+
+  <p>
+    Le informazioni economiche e societarie sono
+    state ricavate principalmente dai documenti
+    pubblici della società e dai suoi depositi
+    presso le autorità finanziarie statunitensi.
+  </p>
+
+  <ul class="source-list">
+    <li>
+      <a href="https://www.lockheedmartin.com/"
+         target="_blank">
+        Lockheed Martin — Sito ufficiale
+      </a>
+    </li>
+
+    <li>
+      <a href="https://investors.lockheedmartin.com/"
+         target="_blank">
+        Lockheed Martin — Investor Relations
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.sec.gov/edgar/browse/?CIK=936468&owner=exclude"
+         target="_blank">
+        U.S. Securities and Exchange Commission — Documenti societari
+      </a>
+    </li>
+
+    <li>
+      <a href="https://investors.lockheedmartin.com/news-releases/"
+         target="_blank">
+        Lockheed Martin — Comunicati finanziari
+      </a>
+    </li>
+  </ul>
+
+  <p class="note">
+    Periodo di riferimento dei dati economici:
+    esercizio 2025. Le informazioni sono presentate
+    in modo descrittivo e non costituiscono una
+    valutazione indipendente dell'azienda.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  THE BUSINESS OF WAR © 2026
+  <br>
+  Independent research project
+  <br>
+  Informazione, analisi e trasparenza.
+</footer>
+
+</body>
+</html>
