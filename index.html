@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>THE BUSINESS OF WAR — An Investigation</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  --bg: #090909;
+  --panel: #111111;
+  --red: #bd2929;
+  --gold: #c5a66b;
+  --white: #f0eee9;
+  --muted: #929292;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+}
+
+header {
+  height: 78px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252525;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 15px;
+}
+
+.logo span { color: var(--red); }
+
+nav { display: flex; gap: 27px; align-items: center; }
+
+nav a {
+  color: #bdbdbd;
+  text-decoration: none;
+  font-size: 12px;
+  transition: .2s;
+}
+
+nav a:hover { color: var(--gold); }
+
+.language {
+  background: transparent;
+  border: 1px solid #555;
+  color: var(--gold);
+  padding: 9px 14px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.hero {
+  min-height: 650px;
+  padding: 110px 9% 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    linear-gradient(90deg, rgba(9,9,9,.98), rgba(9,9,9,.72)),
+    linear-gradient(0deg, #090909, transparent),
+    url('https://images.unsplash.com/photo-1519074069444-1ba4fff66d16?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.eyebrow {
+  color: var(--red);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 105px);
+  line-height: .98;
+  max-width: 850px;
+  letter-spacing: -3px;
+}
+
+h1 span { color: var(--red); }
+
+.hero-description {
+  max-width: 540px;
+  color: #b7b7b7;
+  line-height: 1.8;
+  margin-top: 30px;
+  font-size: 15px;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 38px;
+  padding: 16px 27px;
+  background: var(--red);
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+  width: fit-content;
+  transition: .25s;
+}
+
+.hero-button:hover { background: #e03b3b; }
+
+.section {
+  padding: 100px 9%;
+  border-top: 1px solid #252525;
+}
+
+.section-label {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 53px);
+  margin-bottom: 25px;
+}
+
+.intro-text {
+  max-width: 720px;
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 45px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid #292929;
+  padding: 30px;
+  min-height: 220px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: var(--red);
+  transform: translateY(-4px);
+}
+
+.card-number {
+  color: var(--red);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin: 25px 0 13px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.statement {
+  background: #111;
+  border-left: 3px solid var(--red);
+  padding: 35px;
+  margin-top: 45px;
+  max-width: 850px;
+}
+
+.statement p {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+footer {
+  padding: 45px 9%;
+  border-top: 1px solid #252525;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+@media(max-width: 750px) {
+  header { padding: 0 5%; height: auto; min-height: 75px; }
+  nav { gap: 12px; }
+  nav a { display: none; }
+  .hero { min-height: 580px; padding: 85px 7%; }
+  .section { padding: 75px 7%; }
+  .cards { grid-template-columns: 1fr; }
+  footer { flex-direction: column; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">THE BUSINESS <span>OF WAR</span></div>
+  <nav>
+    <a href="#investigation" data-it="L'INCHIESTA" data-en="THE INVESTIGATION">L'INCHIESTA</a>
+    <a href="#industry" data-it="INDUSTRIA" data-en="INDUSTRY">INDUSTRIA</a>
+    <a href="#finance" data-it="FINANZA" data-en="FINANCE">FINANZA</a>
+    <button class="language" onclick="toggleLanguage()">EN / IT</button>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow" data-it="UN'INCHIESTA SULL'ECONOMIA DEI CONFLITTI" data-en="AN INVESTIGATION INTO THE ECONOMICS OF CONFLICT">
+    UN'INCHIESTA SULL'ECONOMIA DEI CONFLITTI
+  </div>
+
+  <h1>THE BUSINESS<br>OF <span>WAR.</span></h1>
+
+  <p class="hero-description"
+  data-it="Dietro ogni conflitto esiste una complessa rete di interessi economici, industriali e finanziari. Chi ne trae vantaggio? E quale ruolo gioca il denaro nell'economia della guerra?"
+  data-en="Behind every conflict lies a complex network of economic, industrial and financial interests. Who benefits? And what role does money play in the economics of war?">
+  Dietro ogni conflitto esiste una complessa rete di interessi economici, industriali e finanziari. Chi ne trae vantaggio? E quale ruolo gioca il denaro nell'economia della guerra?
+  </p>
+
+  <a href="#investigation" class="hero-button"
+  data-it="ESPLORA L'INCHIESTA →"
+  data-en="EXPLORE THE INVESTIGATION →">ESPLORA L'INCHIESTA →</a>
+</section>
+
+<section class="section" id="investigation">
+  <div class="section-label">01 / THE INVESTIGATION</div>
+
+  <h2 data-it="La guerra oltre il campo di battaglia."
+  data-en="War beyond the battlefield.">
+  La guerra oltre il campo di battaglia.
+  </h2>
+
+  <p class="intro-text"
+  data-it="I conflitti armati non sono soltanto eventi militari e geopolitici. Sono anche fenomeni economici che coinvolgono governi, multinazionali, investitori e mercati finanziari. Questa inchiesta analizza i legami tra guerra, industria e capitale, attraverso dati pubblici, documenti e fonti verificabili."
+  data-en="Armed conflicts are not merely military and geopolitical events. They are also economic phenomena involving governments, multinational corporations, investors and financial markets. This investigation examines the connections between war, industry and capital through public data, documents and verifiable sources.">
+  I conflitti armati non sono soltanto eventi militari e geopolitici. Sono anche fenomeni economici che coinvolgono governi, multinazionali, investitori e mercati finanziari. Questa inchiesta analizza i legami tra guerra, industria e capitale, attraverso dati pubblici, documenti e fonti verificabili.
+  </p>
+</section>
+
+<section class="section" id="industry">
+  <div class="section-label">02 / THE ARMS INDUSTRY</div>
+
+  <h2 data-it="L'industria della difesa."
+  data-en="The defence industry.">
+  L'industria della difesa.
+  </h2>
+
+  <p class="intro-text"
+  data-it="Le principali aziende del settore producono sistemi militari, tecnologie e servizi destinati ai governi di tutto il mondo. Analizzeremo i loro bilanci, contratti e rapporti con le istituzioni."
+  data-en="Major defence companies produce military systems, technologies and services for governments worldwide. We will examine their financial statements, contracts and relationships with institutions.">
+  Le principali aziende del settore producono sistemi militari, tecnologie e servizi destinati ai governi di tutto il mondo. Analizzeremo i loro bilanci, contratti e rapporti con le istituzioni.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <div class="card-number">01 / USA</div>
+      <h3>Lockheed Martin</h3>
+      <p>Aviazione militare, sistemi missilistici e tecnologie per la difesa.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-number">02 / USA</div>
+      <h3>RTX</h3>
+      <p>Sistemi di difesa, radar, motori aeronautici e tecnologie militari.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-number">03 / GERMANY</div>
+      <h3>Rheinmetall</h3>
+      <p>Veicoli militari, munizioni e sistemi terrestri.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-number">04 / ITALY</div>
+      <h3>Leonardo</h3>
+      <p>Aerospazio, elettronica, elicotteri e sistemi per la difesa.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-number">05 / EUROPE</div>
+      <h3>Helsing</h3>
+      <p>Intelligenza artificiale e tecnologie applicate alla difesa.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="finance">
+  <div class="section-label">03 / THE FINANCIAL NETWORK</div>
+
+  <h2 data-it="Il capitale dietro la guerra."
+  data-en="The capital behind war.">
+  Il capitale dietro la guerra.
+  </h2>
+
+  <p class="intro-text"
+  data-it="Oltre ai produttori di armamenti, esiste una rete finanziaria fatta di fondi d'investimento, partecipazioni azionarie e capitali privati. Indagheremo su come funziona e su chi vi partecipa."
+  data-en="Beyond arms manufacturers lies a financial network of investment funds, shareholdings and private capital. We will investigate how it works and who participates in it.">
+  Oltre ai produttori di armamenti, esiste una rete finanziaria fatta di fondi d'investimento, partecipazioni azionarie e capitali privati. Indagheremo su come funziona e su chi vi partecipa.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <div class="card-number">01 / INVESTMENT</div>
+      <h3>BlackRock</h3>
+      <p>Gestione patrimoniale e partecipazioni nei mercati finanziari.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-number">02 / TECHNOLOGY</div>
+      <h3>Prima Materia</h3>
+      <p>Investimenti e sviluppo di tecnologie avanzate.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-number">03 / PRIVATE CAPITAL</div>
+      <h3>Private Investment</h3>
+      <p>Il ruolo dei capitali privati nell'ecosistema tecnologico della difesa.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-label">04 / OUR PURPOSE</div>
+
+  <h2 data-it="Le domande che contano."
+  data-en="The questions that matter.">
+  Le domande che contano.
+  </h2>
+
+  <div class="statement">
+    <p data-it="Chi guadagna economicamente dai conflitti? Chi finanzia l'industria militare? E dove finisce il denaro?"
+    data-en="Who profits economically from conflicts? Who finances the military industry? And where does the money go?">
+    Chi guadagna economicamente dai conflitti? Chi finanzia l'industria militare? E dove finisce il denaro?
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div>THE BUSINESS OF WAR © 2026</div>
+  <div>INDEPENDENT INVESTIGATIVE PROJECT</div>
+  <div>DATA · ECONOMICS · GEOPOLITICS</div>
+</footer>
+
+<script>
+let currentLanguage = 'it';
+
+function toggleLanguage() {
+  currentLanguage = currentLanguage === 'it' ? 'en' : 'it';
+
+  document.documentElement.lang = currentLanguage;
+
+  document.querySelectorAll('[data-it]').forEach(element => {
+    element.textContent = element.getAttribute('data-' + currentLanguage);
+  });
+}
+</script>
+
+</body>
+</html>
